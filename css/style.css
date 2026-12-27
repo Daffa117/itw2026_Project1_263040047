@@ -11,8 +11,8 @@
 body {
 
     font-family: roboto, arial, Arial, Helvetica, sans-serif;
-    background-color: royalblue;
-    color: whitesmoke;
+    background-color: powderblue;
+    color: black;
     line-height: 1.6;
 }
 
@@ -21,19 +21,43 @@ body {
     justify-content: space-between;
     align-items: center;
     background-color: limegreen;
-    padding: 15px 8%;
-    border-bottom: 1px solid powderblue;
+    padding: 0% 8%;
+    border-bottom: 1px solid black;
     position: sticky;
     top: 0;
     z-index: 1000;
 }
 
 .nav-logo {
-    background: linear-gradient(to right, rgb(255, 0, 230), rgb(39, 43, 255));
+    background: linear-gradient(to right, rgb(28, 183, 255), rgb(0, 4, 255));
     color: transparent;
     font-size: 35px;
     margin-bottom: 15px;
     background-clip: text;
+}
 
 
+.menu-toggle {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.menu-icon span {
+    width: 26px;
+    height: 3px;
+    background-color: royalblue;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+.nav-menu {
+    list-style: none;
+    gap: 30px;
+}
+
+nav-menu a {
+    color: powderblue;
+    text-decoration: none;
+    font-weight: 600;
 }
