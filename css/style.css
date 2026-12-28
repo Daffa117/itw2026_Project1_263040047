@@ -60,7 +60,7 @@ img {
 
 .nav-menu a::after {
     content: "";
-    position: relative;
+    position: absolute;
     left: 0;
     bottom: 0;
     width: 0;
@@ -149,4 +149,42 @@ h2::after {
 
 h3 {
     color: royalblue;
+}
+
+
+/* ===== Home ===== */
+#home {
+    padding-top: 0;
+}
+
+#home article,
+#about-me article,
+#skills,
+#contact article {
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(11, 31, 77, 0.15);
+}
+
+#home article {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    position: relative;
+    margin-top: -70px;
+    padding: 40px 45px;
+}
+
+.profile-image {
+    width: 250px;
+    height: 250px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid limegreen;
+    background-color: powderblue;
+}
+
+#home p {
+    font-size: 1.2rem;
 }
