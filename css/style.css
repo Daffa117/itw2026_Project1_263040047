@@ -21,3 +21,55 @@ img {
     max-width: 100%;
     display: block;
 }
+
+/* ===== Navbar ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 8%;
+    background-color: #0b1f4d;
+    border-bottom: 4px solid limegreen;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+.nav-logo {
+    font-size: 1.5rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: powderblue;
+    text-decoration: none;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-menu a {
+    position: relative;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 6px 0;
+}
+
+.nav-menu a::after {
+    content: "";
+    position: relative;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 3px;
+    background-color: limegreen;
+    transition: width 0.3s;
+}
+
+.nav-menu a:hover::after,
+.nav-menu a:focus-visible::after {
+    width: 100%;
+}
