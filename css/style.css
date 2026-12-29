@@ -307,3 +307,54 @@ figcaption p {
     background-color: royalblue;
     color: #ffffff;
 }
+
+/* ===== Contact ===== */
+#contact article {
+    padding: 40px 24px;
+    text-align: center;
+}
+
+#contact p {
+    margin-bottom: 22px;
+}
+
+#contact ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    list-style: none;
+}
+
+#contact a {
+    display: inline-block;
+    min-width: 150px;
+    padding: 12px 28px;
+    border-radius: 999px;
+    border: 2px solid royalblue;
+    color: royalblue;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+#contact a:hover {
+    background-color: royalblue;
+    color: #ffffff;
+}
+
+/* ===== Footer ===== */
+footer {
+    margin-top: 30px;
+    padding: 28px 8%;
+    text-align: center;
+    background-color: #0b1f4d;
+    border-top: 4px solid limegreen;
+    color: powderblue;
+}
+
+footer a {
+    color: limegreen;
+    font-weight: 700;
+    text-decoration: none;
+}
