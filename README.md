@@ -3,7 +3,7 @@
 - NAMA  : DAFA ANDRIANE 
 - NIM   : 263040047
 - KELAS : TEKNIK INFOMATIKA A
-- LIVE  : https://github.com/Daffa117/itw2026_Project1_263040047
+- LIVE  : https://daffa117.github.io/itw2026_Project1_263040047/
 
 
 ## DESKRIPSI 
@@ -23,8 +23,8 @@ Website ini dikembangkan menggunakan HTML sebagai struktur utama dan CSS untuk m
 - | Tanggal | Tool | Untuk apa | Yang saya ambil |
 |------------|--------|----------------------|-------------------------------------|
 | 2026-12-10 | claude | review css navbar | saran terkait dari selctor css , kemudian saya tulis ulang |
-| 2026-12-18 | gemini ai |  mencari refrensi pembuatan hamburger menu di css | di kasi saran dan tidak saya copy paste umtuk codenya sebagai      refrensi saja  |
-| 2026-12-28  | chat gpt | teks buat  project dan readme.md | kata kata nya dan saya revisi juga umtuk kata katanya|
+| 2026-12-18 | gemini ai |  mencari refrensi pembuatan hamburger menu di css | di kasi saran dan tidak saya copy paste umtuk codenya sebagai refrensi saja  |
+| 2026-12-25  | chat gpt | teks buat  project dan readme.md | kata kata nya dan saya revisi juga umtuk kata katanya|
 
 ## BONUS YANG DIKLAIM 
 - 
