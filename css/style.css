@@ -237,3 +237,73 @@ h3 {
     transform: translateY(-5px);
     box-shadow: 0 10px 25px rgba(11, 31, 77, 0.15);
 }
+
+
+/* ===== Projects ===== */
+#projects article>p {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#projects ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));
+    gap: 28px;
+    list-style: none;
+}
+
+#projects li {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(11, 31, 77, 0.15);
+    transition: transform 0.3s;
+}
+
+#projects li:hover {
+    transform: translateY(-8px);
+}
+
+#projects figure {
+    flex: 1;
+}
+
+.project-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: top;
+    background-color: royalblue;
+    color: #ffffff;
+}
+
+figcaption {
+    padding: 20px;
+}
+
+figcaption h3 {
+    margin-bottom: 8px;
+}
+
+figcaption p {
+    font-size: 0.95rem;
+}
+
+#projects li>a {
+    margin: 0 20px 20px;
+    padding: 11px;
+    border-radius: 10px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 700;
+    background-color: limegreen;
+    color: #0b1f4d;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+#projects li>a:hover {
+    background-color: royalblue;
+    color: #ffffff;
+}
